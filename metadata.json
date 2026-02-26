@@ -1,0 +1,7 @@
+{
+  "name": "Sài Gòn Buddy verse 2",
+  "description": "Người bạn AI thông minh, phong cách Neo-Sài Gòn Cyber-Neon hỗ trợ học tập và cân bằng tâm lý cho học sinh sinh viên.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
